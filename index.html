@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Celeste - Test</title>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">VP</span>
+            <span class="logo-text">Gloire Celeste NGOLA</span>
+        </div>
+        <div class="project-name">Demo Project</div>
+        <div class="header-actions">
+            <button class="btn btn-primary">Create with AI</button>
+            <button class="btn btn-success">Create New</button>
+            <button class="btn-icon">👤</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav>
+                <a href="#" class="nav-item" data-page="accueil">
+                    <span class="icon">🏠</span>
+                    <span class="label">Accueil</span>
+                </a>
+                <a href="#" class="nav-item" data-page="apropos">
+                    <span class="icon">👤</span>
+                    <span class="label">A propos</span>
+                </a>
+                <a href="#" class="nav-item" data-page="projets">
+                    <span class="icon">📖</span>
+                    <span class="label">Projets</span>
+                </a>
+                <a href="#" class="nav-item" data-page="veille">
+                    <span class="icon">🎬</span>
+                    <span class="label">Veille technologique</span>
+                </a>
+                <a href="#" class="nav-item" data-page="contact">
+                    <span class="icon">📞</span>
+                    <span class="label">Contact</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Page Accueil -->
+            <div class="page active" id="page-accueil">
+                <section class="feature-cards">
+                    <h2>Bienvenue sur mon Portfolio</h2>
+                    <div class="cards-grid">
+                        <div class="card card-purple">
+                            <h3>Développement Web</h3>
+                            <p>HTML, CSS, JavaScript, React</p>
+                        </div>
+                        <div class="card card-blue">
+                            <h3>Backend</h3>
+                            <p>PHP, Node.js, Python</p>
+                        </div>
+                        <div class="card card-orange">
+                            <h3>Base de données</h3>
+                            <p>MySQL, MongoDB, PostgreSQL</p>
+                        </div>
+                        <div class="card card-red">
+                            <h3>Design</h3>
+                            <p>UI/UX, Figma, Adobe XD</p>
+                        </div>
+                        <div class="card card-teal">
+                            <h3>Outils</h3>
+                            <p>Git, Docker, VS Code</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="templates">
+                    <h2>Mes projets récents</h2>
+                    <div class="templates-grid">
+                        <div class="template-card">
+                            <div class="template-image">🌐</div>
+                            <h4>Site E-commerce</h4>
+                        </div>
+                        <div class="template-card">
+                            <div class="template-image">📱</div>
+                            <h4>Application Mobile</h4>
+                        </div>
+                        <div class="template-card">
+                            <div class="template-image">🎨</div>
+                            <h4>Portfolio Design</h4>
+                        </div>
+                        <div class="template-card">
+                            <div class="template-image">🤖</div>
+                            <h4>Chatbot IA</h4>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Page A propos -->
+            <div class="page" id="page-apropos">
+                <h2>À propos de moi</h2>
+                <div class="about-section">
+                    <div class="about-card">
+                        <h3>👨‍💻 Développeur Full Stack</h3>
+                        <p>Passionné par le développement web et les nouvelles technologies, je crée des applications modernes et performantes.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>🎓 Formation</h3>
+                        <p>BTS SIO option SLAM</p>
+                        <p>Spécialisé en développement d'applications</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>💼 Expérience</h3>
+                        <p>3 ans d'expérience en développement web</p>
+                        <p>Projets personnels et professionnels</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>🚀 Compétences</h3>
+                        <p>Frontend: React, Vue.js, Angular</p>
+                        <p>Backend: PHP, Node.js, Python</p>
+                        <p>Database: MySQL, MongoDB</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page Projets -->
+            <div class="page" id="page-projets">
+                <h2>Mes Projets</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>🛒 Site E-commerce</h3>
+                            <span class="project-tag">Web</span>
+                        </div>
+                        <p>Plateforme de vente en ligne avec panier, paiement sécurisé et gestion des commandes.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>📊 Dashboard Analytics</h3>
+                            <span class="project-tag">Dashboard</span>
+                        </div>
+                        <p>Tableau de bord pour visualiser les données en temps réel avec graphiques interactifs.</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>Chart.js</span>
+                            <span>API REST</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>🎮 Application de Gaming</h3>
+                            <span class="project-tag">Mobile</span>
+                        </div>
+                        <p>Application mobile de gestion de tournois de jeux vidéo.</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>Redux</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page Veille -->
+            <div class="page" id="page-veille">
+                <h2>Veille Technologique</h2>
+                <div class="veille-content">
+                    <div class="veille-card">
+                        <h3>🤖 Intelligence Artificielle</h3>
+                        <p>Suivi des dernières avancées en IA et Machine Learning</p>
+                        <ul>
+                            <li>ChatGPT et modèles de langage</li>
+                            <li>Computer Vision</li>
+                            <li>Deep Learning</li>
+                        </ul>
+                    </div>
+                    <div class="veille-card">
+                        <h3>🌐 Frameworks Web</h3>
+                        <p>Évolution des frameworks JavaScript modernes</p>
+                        <ul>
+                            <li>React 19 et Server Components</li>
+                            <li>Vue 3 Composition API</li>
+                            <li>Svelte et SvelteKit</li>
+                        </ul>
+                    </div>
+                    <div class="veille-card">
+                        <h3>☁️ Cloud & DevOps</h3>
+                        <p>Technologies cloud et pratiques DevOps</p>
+                        <ul>
+                            <li>Docker et Kubernetes</li>
+                            <li>CI/CD avec GitHub Actions</li>
+                            <li>AWS, Azure, Google Cloud</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page Contact -->
+            <div class="page" id="page-contact">
+                <h2>Me Contacter</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>celeste.ngola@example.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+33 6 12 34 56 78</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <h4>Localisation</h4>
+                                <p>Paris, France</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💼</span>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p>linkedin.com/in/celeste-ngola</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <h3>Envoyer un message</h3>
+                        <input type="text" placeholder="Votre nom" required>
+                        <input type="email" placeholder="Votre email" required>
+                        <textarea placeholder="Votre message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        /* Header */
+        .header {
+            background: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+        }
+
+        .logo-icon {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .project-name {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .btn {
+            padding: 0.6rem 1.2rem;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-success {
+            background: #10b981;
+            color: white;
+        }
+
+        .btn-icon {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Container */
+        .container {
+            display: flex;
+            height: calc(100vh - 70px);
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 100px;
+            background: white;
+            padding: 1rem 0;
+            box-shadow: 2px 0 4px rgba(0,0,0,0.05);
+        }
+
+        .nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1rem 0.5rem;
+            text-decoration: none;
+            color: #666;
+            transition: all 0.3s;
+            gap: 0.3rem;
+            cursor: pointer;
+        }
+
+        .nav-item:hover {
+            background: #f0f0f0;
+        }
+
+        .nav-item.active {
+            background: #e0e7ff;
+            color: #667eea;
+            border-left: 3px solid #667eea;
+        }
+
+        .nav-item .icon {
+            font-size: 1.5rem;
+        }
+
+        .nav-item .label {
+            font-size: 0.7rem;
+            text-align: center;
+        }
+
+        /* Main Content */
+        .main-content {
+            flex: 1;
+            padding: 2rem;
+            overflow-y: auto;
+        }
+
+        /* Pages system */
+        .page {
+            display: none;
+            opacity: 0;
+            animation: fadeIn 0.4s ease-in-out forwards;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h2 {
+            margin-bottom: 1.5rem;
+            color: #333;
+            font-size: 2rem;
+        }
+
+        /* Feature Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            padding: 2rem;
+            border-radius: 12px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            min-height: 150px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-purple {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .card-blue {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+        }
+
+        .card-orange {
+            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+        }
+
+        .card-red {
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+        }
+
+        .card-teal {
+            background: linear-gradient(135deg, #14b8a6 0%, #0d9488 100%);
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+        }
+
+        /* Templates Grid */
+        .templates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .template-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .template-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .template-image {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* About Section */
+        .about-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .about-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .about-card h3 {
+            margin-bottom: 1rem;
+            color: #667eea;
+        }
+
+        /* Projects Grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .project-tag {
+            background: #e0e7ff;
+            color: #667eea;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        .project-tech {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .project-tech span {
+            background: #f3f4f6;
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+        }
+
+        /* Veille Content */
+        .veille-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .veille-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .veille-card h3 {
+            margin-bottom: 1rem;
+            color: #667eea;
+        }
+
+        .veille-card ul {
+            margin-left: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .veille-card li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Contact */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            max-width: 1200px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .contact-form h3 {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 0.8rem;
+            margin-bottom: 1rem;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            font-family: inherit;
+        }
+
+        .contact-form button {
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navItems = document.querySelectorAll('.nav-item');
+            const pages = document.querySelectorAll('.page');
+            
+            navItems.forEach(item => {
+                item.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Update active nav item
+                    navItems.forEach(nav => nav.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Get page to show
+                    const pageName = this.getAttribute('data-page');
+                    
+                    // Hide all pages
+                    pages.forEach(page => {
+                        page.classList.remove('active');
+                    });
+                    
+                    // Show selected page
+                    const targetPage = document.getElementById(`page-${pageName}`);
+                    if (targetPage) {
+                        targetPage.classList.add('active');
+                    }
+                });
+            });
+
+            // Set first nav item as active by default
+            if (navItems.length > 0) {
+                navItems[0].classList.add('active');
+            }
+
+            // Contact form submission
+            const contactForm = document.querySelector('.contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Message envoyé ! (Ceci est une démo)');
+                    this.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>
